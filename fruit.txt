@@ -1,3 +1,5 @@
 banana
 apple
 orange
+hello everyone this is a file for my pracitce
+I am so excited that I am learning something new for me.
